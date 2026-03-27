@@ -1,0 +1,27 @@
+package com.crm.pom;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+public class Login {
+@FindBy(name="username")
+ private WebElement username;
+@FindBy(xpath = "//input[@type='password']")
+private WebElement password;
+@FindBy(xpath = "//button[@type='submit']")
+private WebElement login;
+public Login (WebDriver driver) {
+	PageFactory.initElements( driver,this);
+}                                                  //for secure the date we should make Webelements private
+public WebElement username() {
+	return username;
+}
+public WebElement password() {
+	return password;
+}
+public WebElement login() {
+	return login;
+}
+}

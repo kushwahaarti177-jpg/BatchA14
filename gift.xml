@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<parameter name="name" value="simi"></parameter>
+<parameter name="email" value="simi@gmail.com"></parameter>
+<parameter name="name" value="sadhna"></parameter>
+<parameter name="email" value="sadhna@gmail.com"></parameter>
+<parameter name="name" value="Megha"></parameter>
+<parameter name="email" value="megha@gmail.com"></parameter>
+<parameter name="name" value="ranjit"></parameter>
+<parameter name="email" value="ranjit@gmail.com"></parameter>
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="assingnmentSoftHardAssert.GiftCart"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
